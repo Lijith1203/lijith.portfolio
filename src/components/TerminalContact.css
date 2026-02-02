@@ -1,0 +1,268 @@
+/* Terminal Contact Styles */
+.terminal-section {
+    padding: 60px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    /* Authentic monospace */
+}
+
+.terminal-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.terminal-window {
+    background-color: #0c0c0c;
+    /* Deep black */
+    border-radius: 8px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    border: 1px solid #333;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.terminal-header {
+    background-color: #252526;
+    /* VS Code / Terminal gray */
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #1e1e1e;
+    height: 36px;
+    box-sizing: border-box;
+}
+
+.terminal-buttons {
+    display: flex;
+    gap: 8px;
+    margin-right: 16px;
+}
+
+.window-btn {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.window-btn.close {
+    background-color: #ff5f56;
+}
+
+.window-btn.minimize {
+    background-color: #ffbd2e;
+}
+
+.window-btn.maximize {
+    background-color: #27c93f;
+}
+
+.terminal-title {
+    color: #9ca3af;
+    font-size: 0.8rem;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.8;
+}
+
+.terminal-body {
+    padding: 24px;
+    color: #cccccc;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Prompts */
+.terminal-line {
+    margin-bottom: 2px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.prompt-user {
+    color: #818cf8;
+    font-weight: bold;
+}
+
+/* User color */
+.prompt-at {
+    color: #9ca3af;
+}
+
+.prompt-host {
+    color: #34d399;
+    font-weight: bold;
+}
+
+/* Host color */
+.prompt-path {
+    color: #60a5fa;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.prompt-sign {
+    color: #fab387;
+    margin-left: 8px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.cmd-text {
+    color: #e5e7eb;
+    margin-left: 4px;
+}
+
+.cursor-blink {
+    display: inline-block;
+    width: 8px;
+    height: 18px;
+    background-color: #cccccc;
+    margin-left: 4px;
+    animation: blink 1s step-end infinite;
+    vertical-align: middle;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Form Styles */
+.terminal-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-line {
+    display: flex;
+    align-items: baseline;
+    /* Align text baselines */
+}
+
+.prompt-arrow {
+    color: #27c93f;
+    /* Success green */
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.prompt-label {
+    color: #facc15;
+    /* Yellow prompt for input fields */
+    min-width: 90px;
+    margin-right: 10px;
+}
+
+.terminal-input {
+    background: transparent;
+    border: none;
+    color: #4ade80;
+    /* Green text for active input */
+    font-family: inherit;
+    font-size: inherit;
+    flex: 1;
+    outline: none;
+    padding: 0;
+    margin: 0;
+}
+
+.terminal-input::placeholder {
+    color: #4b5563;
+    font-style: italic;
+}
+
+/* Dynamic Flow Styles */
+.history-line {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+}
+
+.history-value {
+    color: #e5e7eb;
+    margin-left: 0;
+}
+
+.output-text {
+    font-family: inherit;
+    display: block;
+    margin-top: 4px;
+}
+
+.success-text {
+    font-family: inherit;
+    display: block;
+    margin-top: 4px;
+    font-weight: bold;
+}
+
+.terminal-textarea {
+    resize: none;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: inherit;
+    font-size: inherit;
+    width: 100%;
+    outline: none;
+    padding: 0;
+    min-height: 24px;
+    height: auto;
+    overflow: hidden;
+}
+
+/* Submit Line styling */
+.terminal-submit-line {
+    margin-top: 20px;
+}
+
+.terminal-submit {
+    background: transparent;
+    border: 1px dashed #4ade80;
+    /* Dashed green border */
+    color: #4ade80;
+    font-family: inherit;
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.terminal-submit:hover {
+    background: rgba(74, 222, 128, 0.1);
+    box-shadow: 0 0 15px rgba(74, 222, 128, 0.2);
+}
+
+.output-message {
+    color: #9ca3af;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+@media (max-width: 640px) {
+    .form-line {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .terminal-input {
+        width: 100%;
+        margin-top: 4px;
+        padding-left: 12px;
+        border-left: 2px solid #333;
+        /* Visual indicator indentation on mobile */
+    }
+}

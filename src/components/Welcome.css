@@ -1,0 +1,122 @@
+/* src/components/Welcome.css */
+.welcome-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000000;
+    /* Start dark for high contrast impact */
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Space out top/center/bottom */
+    align-items: center;
+    padding: 2rem;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.welcome-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    position: relative;
+    width: 100%;
+}
+
+/* Center Content: The Counter */
+.welcome-logo {
+    filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.3));
+    user-select: none;
+    pointer-events: none;
+}
+
+.counter-text {
+    font-family: 'FluxDemo', sans-serif;
+    /* Use custom display font */
+    font-size: 12rem;
+    line-height: 1;
+    font-weight: normal;
+    background: linear-gradient(to bottom, #ffffff 0%, #666666 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.05em;
+    position: relative;
+    z-index: 2;
+}
+
+/* Optional glow behind the number */
+.counter-text::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 120%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 60%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Bottom status bar */
+.welcome-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #888888;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding-bottom: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5rem;
+}
+
+.loading-bar-container {
+    width: 200px;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.loading-bar {
+    height: 100%;
+    background-color: #ffffff;
+    width: 0%;
+}
+
+.brand-reveal {
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #fff;
+    opacity: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .counter-text {
+        font-size: 6rem;
+    }
+
+    .welcome-bottom {
+        font-size: 0.75rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .loading-bar-container {
+        width: 100px;
+    }
+}

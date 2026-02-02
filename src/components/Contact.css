@@ -1,0 +1,228 @@
+.contact-section {
+    padding: 120px 24px 60px;
+    min-height: 100vh;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    /* Changed to column to avoid row-flex width issues */
+    justify-content: center;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Hero Text */
+.contact-hero-text {
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin-top: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-header {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+}
+
+.contact-subtitle {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+.contact-desc {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: #6b7280;
+    margin-bottom: 40px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.detail-icon {
+    width: 48px;
+    height: 48px;
+    background: #f3f4f6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+}
+
+.detail-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-text .label {
+    font-size: 0.875rem;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.detail-text .value {
+    font-size: 1rem;
+    color: #111827;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.detail-text .value:hover {
+    color: #000000;
+}
+
+/* Social Cards Grid */
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+    /* Force full width */
+}
+
+.social-card {
+    background: #ffffff;
+    /* Pure white */
+    border: 2px solid var(--card-bg);
+    /* Use the light tint for border */
+    border-radius: 20px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+    /* Extremely subtle */
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--card-color);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+.social-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    background: #ffffff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    flex-shrink: 0;
+}
+
+.social-info {
+    flex-grow: 1;
+    min-width: 0;
+    /* Prevents flex child from overflowing */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.social-name {
+    font-size: 1.15rem;
+    /* Slightly reduced for better mobile fit */
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.social-value {
+    font-size: 0.95rem;
+    color: #6b7280;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+
+.social-arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    transition: all 0.3s ease;
+}
+
+.social-card:hover .social-arrow {
+    background: var(--card-color);
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .contact-content {
+        gap: 60px;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 110px 20px 40px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contact-subtitle {
+        font-size: 1.75rem;
+    }
+
+    .social-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .social-card {
+        padding: 24px;
+    }
+}
